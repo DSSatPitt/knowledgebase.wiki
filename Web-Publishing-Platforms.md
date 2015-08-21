@@ -4,13 +4,14 @@
 * [University Marketing and Communications Web Team](http://www.umc.pitt.edu/web/)
 
 ## WordPress
-[wordpress.com hosting](wordpress.com)
+*[wordpress.com hosting](wordpress.com)
 
 ## Github
-[Github pages](https://pages.github.com/) and [Github wikis](https://help.github.com/articles/about-github-wikis/)
+* [Github pages](https://pages.github.com/)
+* [Github wikis](https://help.github.com/articles/about-github-wikis/)
 
 ## Wikis
-[MediaWiki](https://www.mediawiki.org/wiki/MediaWiki)
+###[MediaWiki](https://www.mediawiki.org/wiki/MediaWiki)
 * [MediaWiki 1-Click Install at Dreamhost](http://wiki.dreamhost.com/Available_One_Click_Installs)
 
 ## [Scalar](http://scalar.usc.edu/)
