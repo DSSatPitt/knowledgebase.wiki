@@ -4,7 +4,7 @@
 * [University Marketing and Communications Web Team](http://www.umc.pitt.edu/web/)
 
 ## WordPress
-*[wordpress.com hosting](wordpress.com)
+* [wordpress.com hosting](wordpress.com)
 
 ## Github
 * [Github pages](https://pages.github.com/)
