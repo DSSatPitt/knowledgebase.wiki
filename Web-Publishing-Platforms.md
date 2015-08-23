@@ -1,6 +1,6 @@
 ## Pitt resources
 * [Pitt tilde webspace](http://technology.pitt.edu/service/personal-web-sites-and-unix-timesharing)
-** Step-by-step instructions for this are [here](http://technology.pitt.edu/support/creating-your-own-web-site)
+  * Step-by-step instructions for this are [here](http://technology.pitt.edu/support/creating-your-own-web-site)
 * [CSSD's Enterprise Web Infrastructure](http://technology.pitt.edu/service/enterprise-web-infrastructure)
 * [University Marketing and Communications Web Team](http://www.umc.pitt.edu/web/)
 
