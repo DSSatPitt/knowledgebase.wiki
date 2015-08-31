@@ -4,6 +4,9 @@
 * [CSSD's Enterprise Web Infrastructure](http://technology.pitt.edu/service/enterprise-web-infrastructure)
 * [University Marketing and Communications Web Team](http://www.umc.pitt.edu/web/)
 
+## Static Sites
+* [How (and Why) to Generate a Static Website Using Jekyll, Part 1, Alex Gil](http://chronicle.com/blogs/profhacker/jekyll1/60913)
+
 ## WordPress
 * [wordpress.com hosting](wordpress.com)
 
