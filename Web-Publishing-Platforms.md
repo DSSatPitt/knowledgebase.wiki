@@ -6,6 +6,8 @@
 
 ## Static Sites
 * [How (and Why) to Generate a Static Website Using Jekyll, Part 1, Alex Gil](http://chronicle.com/blogs/profhacker/jekyll1/60913)
+* [Grav](http://getgrav.org/) - a quick and easy flat-file CMS 
+* [Pico](http://picocms.org/) - another simple flat file CMS
 
 ## WordPress
 * [wordpress.com hosting](wordpress.com)
