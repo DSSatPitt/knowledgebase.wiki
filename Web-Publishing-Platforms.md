@@ -9,7 +9,12 @@
 * [Grav](http://getgrav.org/) - a quick and easy flat-file CMS 
 * [Pico](http://picocms.org/) - another simple flat file CMS
 
-## WordPress
+## Documentation Systems
+* [mkdocs](http://www.mkdocs.org/) - a markdown based static site generator with templates oriented towards documentation
+* [GitBook](https://www.gitbook.com/) - a git and markdown backed book authoring & publishing system
+* [Read the Docs](https://readthedocs.org/) - a site and platform for creating and publishing documentation
+
+## Database Driven
 * [wordpress.com hosting](wordpress.com)
 
 ## Github
@@ -20,4 +25,6 @@
 ###[MediaWiki](https://www.mediawiki.org/wiki/MediaWiki)
 * [MediaWiki 1-Click Install at Dreamhost](http://wiki.dreamhost.com/Available_One_Click_Installs)
 
-## [Scalar](http://scalar.usc.edu/)
+## Other
+
+[Scalar](http://scalar.usc.edu/)
