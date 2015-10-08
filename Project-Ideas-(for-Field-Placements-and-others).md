@@ -5,4 +5,5 @@
 * derived data from ULS digital collections (NER, feature extraction, geocoding, etc.) + APIs
 * annotation platforms ([hypothes.is](https://hypothes.is/))
 * forensics machine in Hillman Digital Stewardship Lab 
+* deal with purchased data in ULS - on CDROM, files that may be on librarians, procedure for cataloging, libguide for purchased datasets
 
